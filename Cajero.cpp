@@ -22,7 +22,8 @@ main(){
 			
 			saldo_final = saldo_inicial + depocito;
 			
-			printf("\nel depocito fue exitoso: %f", saldo_final);
+			printf("\nEl depocito fue exitoso");
+			printf("\nSu saldo final es de: %f $", saldo_final);
 			break;
 		case 2:
 			printf("ingrese el monto que desea retirar: ");
@@ -32,12 +33,13 @@ main(){
 				printf("el monto que decea retirar no esta disponible");
 			}
 			else{
-				printf("la transaccion fue un exito");
+				printf("La transaccion fue un exito");
+
+				saldo_final = saldo_inicial - retirar;
+				printf("\nSu saldo final es de: %f $", saldo_final);
+				break;
 			}
-			saldo_final = retirar - saldo_inicial;
 			
-			printf("\nsu saldo final es de: %f", saldo_final);
-			break;
 		case 3:
 			break;
 	}
